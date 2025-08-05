@@ -1,0 +1,22 @@
+
+<script>
+    var size = Number(prompt("enter a size of array"));
+    var numbers= [];
+    var product = 1;
+    var sum=0;
+    for(var i = 0; i < size; i++){
+     numbers[i] =Number(prompt("enter a number"));
+    }
+
+     for(var i = 0; i < size; i++){
+     	product = product*numbers[i];
+	sum = sum + numbers[i];
+    }
+    document.write("The sum is" + sum);
+    document.write("the product is"+ product);
+    
+    
+    
+</script>
+
+

@@ -1,0 +1,21 @@
+<script>
+let menu = {
+    "North Indian": {
+        "Vegetarian": {
+            "Bread": {"t1":"Roti", "t2":"Naan", "t3":"Paratha"},
+            "Rice": {"u1":"Rajma Rice", "u2":"Dal Rice"},
+        },
+        "Non-vegetarian": {"v1":"Chicken", "v2":"Mutton"}
+    },
+    "South Indian": {
+        "Vegetarian": {
+            "Bread": {"x1":"Dosa", "x2":"Appam", "x3":"Idli"},
+            "Rice": {"y1":"Curd Rice", "y2":"Lemon Rice", "y3":"Tamarind Rice"},
+        },
+        "Non-vegetarian": {"r1":"Chicken Biryani", "r2":"Mutton Biryani", "r3":"Kappa & Meen Curry"}
+    }
+};
+
+document.write("The value you searched for is: " + menu["South Indian"]["Non-vegetarian"]["r1"] + "<br>");
+document.write("The value you searched for is: " + menu["North Indian"]["Vegetarian"]["Bread"]["t2"]);
+</script>

@@ -1,0 +1,15 @@
+<script>
+var interest; 
+function AnnualInterest(depositAmount, interestRate, durationInMonths) {
+var monthlyInterestRate = interestRate / 100; 
+var years = durationInMonths / 12; 
+interest = depositAmount * monthlyInterestRate * years;  
+}
+
+var depositAmount = 1000; 
+var interestRate = 5; 
+var durationInMonths = 7;
+
+AnnualInterest(depositAmount, interestRate, durationInMonths);
+document.write("Interest : " + interest);
+</script>

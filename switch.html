@@ -1,0 +1,48 @@
+<script>
+    var ch = prompt("Menu\n1. Addition  2. Subtraction  3. Multiplication  4. Division  5. Modulus\nChoose one:");
+    switch (ch) {
+        case '1':
+            var a = prompt("Enter the first number");
+            var b = prompt("Enter the second number");
+            a = Number(a);
+            b = Number(b);
+            var result = a + b; // Numeric addition
+            document.write("Result: " + result);
+            break;
+        case '2':
+            var a = prompt("Enter the first number");
+            var b = prompt("Enter the second number");
+            a = Number(a);
+            b = Number(b);
+            var result = a - b; // Numeric subtraction
+            document.write("Result: " + result);
+            break;
+        case '3':
+            var a = prompt("Enter the first number");
+            var b = prompt("Enter the second number");
+            a = Number(a);
+            b = Number(b);
+            var result = a * b; // Numeric multiplication
+            document.write("Result: " + result);
+            break;
+        case '4':
+            var a = prompt("Enter the first number");
+            var b = prompt("Enter the second number");
+            a = Number(a);
+            b = Number(b);
+            var result = a / b; // Numeric division
+            document.write("Result: " + result);
+            break;
+        case '5':
+            var a = prompt("Enter the first number");
+            var b = prompt("Enter the second number");
+            a = Number(a);
+            b = Number(b);
+            var result = a % b; // Numeric modulus
+            document.write("Result: " + result);
+            break;
+        default:
+            document.write("You entered a wrong number");
+            break;
+    }
+</script>

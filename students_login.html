@@ -1,0 +1,23 @@
+<script>
+preDefinedUsername="ScopeIndia";
+preDefinedPassword="Scope@123";
+var attempt = 3
+while(attempt>0)
+{
+   var Username=prompt("Enter Username:");
+   var Password=prompt("Enter Password:");
+   if(preDefinedUsername==Username && preDefinedPassword==Password)
+{
+   document.write("Login crenditials validated<br>Access Granted");
+   break;
+    }
+   else
+   {
+   attempt--;
+   if(attempt>0)
+    alert("Invalid Credentials"+attempt+"attempts left");
+   else
+   document.write("Credentials are wrong");
+}
+}
+</script>

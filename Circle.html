@@ -1,0 +1,58 @@
+<script>
+class Circle {
+  constructor(radius) {
+    this.radius = radius; // Store the radius in the object
+    document.write("Radius of the circle is: " + this.radius + "<br>");
+  }
+
+  displayDetails() {
+    // Calculate the area and perimeter
+    let area = 3.14 * this.radius * this.radius;
+    let perimeter = 2 * 3.14 * this.radius;
+
+    // Display the area and perimeter
+    document.write("The area of the circle is: " + area + "<br>");
+    document.write("The perimeter of the circle is: " + perimeter + "<br>");
+  }
+}
+
+class Circle3D {
+  constructor(radius) {
+    this.radius = radius; // Store the radius in the object
+    document.write("<br>The radius of the 3D circle is: " + this.radius + "<br>");
+  }
+
+  displayDetails() {
+    // Calculate the volume of the sphere and hemisphere
+    let volumeSphere = (4 / 3) * 3.14 * this.radius * this.radius * this.radius;
+    let volumeHemisphere = (2 / 3) * 3.14 * this.radius * this.radius * this.radius;
+
+    // Display the volumes
+    document.write("Volume of the sphere is: " + volumeSphere + "<br>");
+    document.write("Volume of the hemisphere is: " + volumeHemisphere + "<br>");
+  }
+}
+
+let radius = prompt("Enter the radius:"); // Ask the user for the radius
+let circle1 = new Circle(radius); // Create a new Circle object
+circle1.displayDetails(); // Show the details of the circle
+
+let circle3d1 = new Circle3D(radius); // Create a new Circle3D object
+circle3d1.displayDetails(); // Show the details of the 3D circle
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>

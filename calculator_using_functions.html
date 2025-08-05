@@ -1,0 +1,26 @@
+
+	<script>
+	function calculate() {
+		var num1 = parseFloat(prompt("Enter first number"));
+		var num2 = parseFloat(prompt("Enter second number"));
+		var operation = prompt("Enter operation (+, -, *, /)");
+
+		switch (operation) {
+			case "+":
+				document.write(num1 + " + " + num2 + " = " + (num1 + num2));
+				break;
+			case "-":
+				document.write(num1 + " - " + num2 + " = " + (num1 - num2));
+				break;
+			case "*":
+				document.write(num1 + " * " + num2 + " = " + (num1 * num2));
+				break;
+			case "/":
+				document.write(num1 + " / " + num2 + " = " + (num1 / num2));
+				break;
+			default:
+				document.write("Invalid Operation. Please try again.");
+				break;
+		}
+	}
+</script>

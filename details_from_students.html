@@ -1,0 +1,24 @@
+<script>
+	class Student{
+	constructor(firstName,lastName,placeOfResidence,email,address){
+	   this.firstName = firstName;
+	   this.lastName  = lastName;
+	   this.placeOfResidence = placeOfResidence;
+           this.email = email;
+	   this.address = address;
+            }
+	    displayDetails(){
+	      document.write("Details Of Student<br>");
+ 	      document.write("First Name: " + this.firstName + "<br>");
+	      document.write("Place of Residence: " + this.placeOfResidence + "<br>");
+	      document.write("Email: " + this.email + "<br>");
+              document.write("Address: " + this.address + "<br>");
+              }
+	      }
+
+
+             var student = new Student("Walter", "White", "Los Santos", "walterwhite@gmail.com","456 street,Los Santos");
+	   
+ 	     student.displayDetails();
+           
+</script>
